@@ -8,6 +8,5 @@ IMAGE_INSTALL:append = " \
     htop \
     nano \
     vim \
-    systemd \
     opencv \
 "
